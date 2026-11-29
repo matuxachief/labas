@@ -19,10 +19,10 @@ public class Main2 {
         while (left <= right) {
             long mid = left + (right - left) / 2;
 
-            long cols = mid / w;
-            long rows = mid / h;
+            long vshiriny = mid / w;
+            long vvisoty = mid / h;
 
-            if (cols > 0 && rows > 0 && cols >= (n + rows - 1) / rows) {
+            if (vshiriny > 0 && vvisoty > 0 && vshiriny >= (n + vvisoty - 1) / vvisoty) {
                 ans = mid;
                 right = mid - 1;
             } else {
